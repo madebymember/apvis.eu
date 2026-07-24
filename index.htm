@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APVIS informacijos centras | Kvietimai ir pagalba pareiškėjams</title>
+  <meta name="description" content="APVIS informacijos centras pareiškėjams: aktualūs kvietimai, terminai, dokumentai, paraiškų rengimo gairės, DUK ir kontaktai.">
+  <meta name="keywords" content="APVIS, apvis.lt, kvietimai, pareiškėjai, finansavimas, dokumentai, paraiškos, APVA">
+  <meta name="author" content="APVIS informacijos centras">
+  <meta name="theme-color" content="#0b5ed7">
+
+  <meta property="og:title" content="APVIS informacijos centras">
+  <meta property="og:description" content="Vieno langelio informacinė svetainė pareiškėjams apie APVIS kvietimus, terminus, dokumentus ir paraiškų rengimą.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="lt_LT">
+
+  https://cdn.jsdelivr.net
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.ootstrap.min.css
+  <links/css/styles.css
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Pereiti prie pagrindinio="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom" aria-label="Pagrindinė navigacija">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="APVIS informacijos centras">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span>
+            <strong>APVIS</strong>
+            <small class="d-block text-muted">Informacijos centras</small>
+          </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Atidaryti navigaciją">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Pradžia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kvietimai.html">Kvietimai</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gidas.html">Pareiškėjų gidas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dokumentai.html">Dokumentai</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="duk.html">DUK</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="naujienos.html">Naujienos</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary btn-sm px-3" href="kontaktai.html">Kontaktai</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="section-label">APVIS kvietimų ir pareiškėjų informacijos centras</span>
+            <h1 class="hero-title">Raskite aktualius kvietimus, terminus ir dokumentus vienoje vietoje</h1>
+            <p class="hero-text">
+              Ši svetainė skirta pareiškėjams, kurie nori greitai rasti informaciją apie finansavimo kvietimus,
+              paraiškų rengimą, svarbias datas, reikalingus dokumentus ir pagalbos kontaktus.
+            </p>
+
+            <form class="hero-search" role="search" aria-label="Kvietimų paieška" id="homeSearchForm">
+              <label for="homeSearchInput" class="visually-hidden">Ieškoti kvietimų</label>
+              <input id="homeSearchInput" class="form-control form-control-lg" type="search" placeholder="Ieškokite pagal programą, temą ar pareiškėjo tipą">
+              <button class="btn btn-primary btn-lg" type="submit">Ieškoti</button>
+            </form>
+
+            <div class="hero-actions">
+              <a href="kvietimai.html" class="btn btn-outline-primary">Peržiūrėti visus kvietimus</a>
+              <a href="gidas.html" class="btn btn-link">Kaip pateikti paraišką?</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <aside class="hero-card" aria-label="Greita informacija">
+              <div class="hero-card-header">
+                <span class="status-dot"></span>
+                <strong>Greita suvestinė</strong>
+              </div>
+
+              <div class="summary-grid">
+                <div class="summary-item">
+                  <span class="summary-value" id="activeCallsCount">0</span>
+                  <span class="summary-label">aktyvūs kvietimai</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-value" id="endingSoonCount">0</span>
+                  <span class="summary-label">terminas artėja</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-value">24/7</span>
+                  <span class="summary-label">informacija pasiekiama</span>
+                </div>
+              </div>
+
+              <hr>
+
+              <h2 class="h5 mb-3">Artimiausias terminas</h2>
+              <div id="nearestDeadline" class="deadline-card">
+                Duomenys įkeliami...
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section bg-white" aria-labelledby="featuredCallsTitle">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">Aktualu dabar</span>
+            <h2 id="featuredCallsTitle">Aktualiausi kvietimai</h2>
+          </div>
+          <a href="kvietimai.html" class="btn btn-outline-primary btn-sm">Visi kvietimai</a>
+        </div>
+
+        <div class="row g-4" id="featuredCallsContainer" aria-live="polite">
+          <div class="col-12">
+            <div class="loading-box">Kvietimai įkeliami...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section soft-bg" aria-labelledby="importantDatesTitle">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-5">
+            <span class="section-label">Terminai</span>
+            <h2 id="importantDatesTitle">Svarbios datos</h2>
+            <p class="section-description">
+              Stebėkite kvietimų pradžios, pabaigos ir vertinimo datas. Rekomenduojama paraišką pradėti rengti iš anksto,
+              kad liktų laiko dokumentų patikrai.
+            </p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="timeline" id="importantDatesList">
+              <div class="loading-box">Datos įkeliamos...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section bg-white" aria-labelledby="applicantJourneyTitle">
+      <div class="container">
+        <div class="text-center section-heading-centered">
+          <span class="section-label">Pareiškėjo kelias</span>
+          <h2 id="applicantJourneyTitle">Nuo kvietimo paieškos iki paraiškos pateikimo</h2>
+          <p>
+            Aiškus procesas padeda pareiškėjui suprasti, kokius veiksmus atlikti ir kokius dokumentus pasirengti.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="journey-card">
+              <span class="journey-number">1</span>
+              <h3>Raskite kvietimą</h3>
+              <p>Pasirinkite programą, pareiškėjo tipą ir patikrinkite kvietimo sąlygas.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="journey-card">
+              <span class="journey-number">2</span>
+              <h3>Įvertinkite tinkamumą</h3>
+              <p>Peržiūrėkite finansavimo sąlygas, terminus ir privalomus dokumentus.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="journey-card">
+              <span class="journey-number">3</span>
+              <h3>Parenkite dokumentus</h3>
+              <p>Atsisiųskite formas, rekomendacijas ir pasirenkite paraiškos informaciją.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="journey-card">
+              <span class="journey-number">4</span>
+              <h3>Pateikite paraišką</h3>
+              <p>Pateikite paraišką per APVIS ir stebėkite jos būseną pagal nurodytą tvarką.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section soft-bg" aria-labelledby="documentsTitle">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">Dokumentai</span>
+            <h2 id="documentsTitle">Naudingi dokumentai</h2>
+          </div>
+          <a href="dokumentai.html" class="btn btn-outline-primary btn-sm">Dokumentų centras</a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="document-card">
+              <div class="document-icon" aria-hidden="true">PDF</div>
+              <h3>Paraiškos rengimo gairės</h3>
+              <p>Trumpas vadovas, padedantis pasirengti paraišką ir privalomus priedus.</p>
+              <a href="dokumentai.html" class="stretched-link">Peržiūrėti dokumentą</a>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="document-card">
+              <div class="document-icon" aria-hidden="true">DOC</div>
+              <h3>Dokumentų sąrašas</h3>
+              <p>Rekomenduojamas dokumentų sąrašas pagal kvietimo tipą ir pareiškėją.</p>
+              <a href="dokumentai.html" class="stretched-link">Peržiūrėti dokumentą</a>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="document-card">
+              <div class="document-icon" aria-hidden="true">XLS</div>
+              <h3>Biudžeto skaičiuoklė</h3>
+              <p>Pavyzdinė biudžeto forma planuojamoms išlaidoms ir finansavimo daliai įsivertinti.</p>
+              <a href="dokumentai.html" class="stretched-link">Peržiūrėti dokumentą</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section bg-white" aria-labelledby="newsTitle">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">Naujienos</span>
+            <h2 id="newsTitle">Paskutinės naujienos</h2>
+          </div>
+          <a href="naujienos.html" class="btn btn-outline-primary btn-sm">Visos naujienos</a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="news-card">
+              <time datetime="2026-07-24">2026-07-24</time>
+              <h3>Atnaujintos paraiškų rengimo rekomendacijos</h3>
+              <p>Pareiškėjams pateikiama aiškesnė informacija apie dažniausiai pasitaikančias klaidas.</p>
+              <a href="naujienos.html">Skaityti daugiau</a>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="news-card">
+              <time datetime="2026-07-18">2026-07-18</time>
+              <h3>Paskelbti nauji kvietimų terminai</h3>
+              <p>Atnaujintas svarbių datų sąrašas pagal aktyvias finansavimo kryptis.</p>
+              <a href="naujienos.html">Skaityti daugiau</a>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="news-card">
+              <time datetime="2026-07-10">2026-07-10</time>
+              <h3>Dokumentų centre pridėtos naujos formos</h3>
+              <p>Pareiškėjai gali rasti papildytus dokumentų šablonus ir patikros sąrašus.</p>
+              <a href="naujienos.html">Skaityti daugiau</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="ctaTitle">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2 id="ctaTitle">Neradote atsakymo?</h2>
+            <p>Peržiūrėkite dažniausiai užduodamus klausimus arba susisiekite su atsakingais specialistais.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="duk.html" class="btn btn-light">DUK</a>
+            <a href="kontaktai.html" class="btn btn-outline-light">Kontaktai</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Svetainės apačia">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h2 class="h5">APVIS informacijos centras</h2>
+          <p>
+            Informacinė svetainė, skirta greitai rasti kvietimus, dokumentus, terminus ir pagalbą pareiškėjams.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-title">Navigacija</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Pradžia</a></li>
+            <li><a href="kvietimai.html">Kvietimai</a></li>
+            <li><a href="gidas.html">Gidas</a></li>
+            <li><a href="dokumentai.html">Dokumentai</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-title">Pagalba</h3>
+          <ul class="footer-links">
+            <li><a href="duk.html">DUK</a></li>
+            <li><a href="kontaktai.html">Kontaktai</a></li>
+            <li><a href="naujienos.html">Naujienos</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h3 class="footer-title">Pastaba</h3>
+          <p>
+            Ši demonstracinė svetainės versija parengta statiniam talpinimui GitHub Pages aplinkoje.
+            Duomenys pateikiami kaip pavyzdiniai ir gali būti keičiami JavaScript faile arba atskirame JSON faile.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 APVIS informacijos centras</span>
+        <span>Parengta GitHub Pages statinei svetainei</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" id="backToTopButton" aria-label="Grįžti į puslapio viršų">
+    ↑
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@/bootstrap.bundle.min.jsscript>
+  <script src="assets/js/script.js"><//html>
